@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:fff8d5,50:ffe58f,100:f7cb66&height=180&section=header&text=Hello%2C%20I%27m%20Chaeyeon%21%20%F0%9F%8C%BC&fontColor=554326&fontSize=42&fontAlignY=50&animation=fadeIn" width="100%" alt="Hello, I'm Chaeyeon! 🌼" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:fff8d5,50:ffe58f,100:f7cb66&height=180&section=header&text=Chaeyeon%20Kim&fontColor=554326&fontSize=48&fontAlignY=50&animation=fadeIn" width="100%" alt="Chaeyeon Kim" />
 
 <br /><br />
 
