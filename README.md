@@ -2,11 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Chaeyeon%20KIM&animation=twinkling&fontColor=ffffff&fontSize=60" alt="Chaeyeon KIM" />
 
-### 사용자에게 닿는 화면과 기능을 만드는 개발자 김채연입니다.
-
-React·TypeScript로 웹 화면을 만들고, Expo·React Native로 앱을 개발합니다.  
-데이터와 API를 연결하고 사용 흐름에서 생기는 문제를 살펴보는 데 관심이 있습니다.
-
 </div>
 
 ## Projects
